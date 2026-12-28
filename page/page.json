@@ -1,0 +1,33 @@
+{
+	"play_folder": "game",
+	"title": "Moon Garden",
+	"pitch": "Grow plants in lunar craters and collect the air they make before yours runs out.",
+	"about": "You have one tank of air and seven craters. Plants turn water into air, but they take a few seconds to grow, and the only water around falls from the sky as ice.\n\nPlant early, watch which bubbles are full, and grab every piece of ice you can. The longer you last, the faster you breathe.\n\nThis is the sample game that ships with the project, so feel free to take it apart.",
+	"tags": ["survival", "relaxing", "2d", "one-minute"],
+	"age": "everyone",
+	"works_on": ["desktop", "phone"],
+	"how_to_play": [
+		{
+			"do": "Plant a seed",
+			"touch": "Tap an empty crater",
+			"mouse": "Click an empty crater",
+			"keyboard": "Arrow keys, then Space"
+		},
+		{
+			"do": "Collect air",
+			"touch": "Tap a plant with a full bubble",
+			"mouse": "Click it",
+			"keyboard": "Space"
+		},
+		{
+			"do": "Catch ice for water",
+			"touch": "Tap the falling ice",
+			"mouse": "Click it",
+			"keyboard": "Arrow up"
+		}
+	],
+	"cover": "garden.png",
+	"gallery": ["first-seeds.png", "garden.png", "low-air.png"],
+	"theme": { "background": "#0d1020", "text": "#f2efe6", "accent": "#7fd6a4" },
+	"made_with": "Claude Code"
+}
